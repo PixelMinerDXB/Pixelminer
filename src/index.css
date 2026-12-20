@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    font-family: var(--font-sans);
+    background-color: #e8eff7;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.pt-safe {
+  padding-top: max(14px, env(safe-area-inset-top));
+}
+
+.pb-safe {
+  padding-bottom: max(18px, env(safe-area-inset-bottom));
+}
+
+.touch-game {
+  touch-action: manipulation;
+}

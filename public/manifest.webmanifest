@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Echo Loop",
+  "short_name": "Echo Loop",
+  "description": "Draw luminous loops to capture drifting shards, leave pulsing echo ghosts, and chain harmonic combos.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#17243A",
+  "background_color": "#EEF3F8",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

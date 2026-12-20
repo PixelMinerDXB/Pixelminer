@@ -1,0 +1,6 @@
+{
+  "name": "Sky Stack",
+  "description": "A serene, tactile one-tap isometric tower stacking game built for iPhone and touch screens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
